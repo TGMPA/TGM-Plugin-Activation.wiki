@@ -4,8 +4,9 @@
 * My theme/plugin includes TGMPA version #, but it seems an older version of TGMPA is used. What gives ?
 * How can I find out what version of TGMPA is being used ?
 * A plugin says it needs an update, but when I try to update, it says "_The plugin is at the latest version_".
+* I've bundled a new version of a plugin with my theme. Why does TGMPA not show there is an update available ?
 * I get a fatal PHP error `Fatal error: Call to protected TGM_Plugin_Activation::__construct() from invalid context`. Help!
-
+* I get a fatal PHP error `Fatal error: Class ‘TGM_Bulk_Installer’ not found`. Help!
 
 #### How do I add TGMPA to my theme/plugin ?
 Follow [the Installation Instructions](https://github.com/TGMPA/TGM-Plugin-Activation/blob/develop/README.md) in the readme file.

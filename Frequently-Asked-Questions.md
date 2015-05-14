@@ -1,10 +1,17 @@
 #### Question index
+* How do I add TGMPA to my theme/plugin ?
+* How do I remove TGMPA from my theme/plugin ?
 * My theme/plugin includes TGMPA version #, but it seems an older version of TGMPA is used. What gives ?
 * How can I find out what version of TGMPA is being used ?
 * A plugin says it needs an update, but when I try to update, it says "_The plugin is at the latest version_".
 * I get a fatal PHP error `Fatal error: Call to protected TGM_Plugin_Activation::__construct() from invalid context`. Help!
-* How do I remove TGMPA from my theme/plugin ?
 
+
+#### How do I add TGMPA to my theme/plugin ?
+Follow [the Installation Instructions](https://github.com/TGMPA/TGM-Plugin-Activation/blob/develop/README.md) in the readme file.
+
+#### How do I remove TGMPA from my theme/plugin ?
+Follow [[the removal instructions|Removing-TGM-Plugin-Activation-From-Your-Theme-Or-Plugin]]
 
 #### My theme/plugin includes TGMPA version #, but it seems an older version of TGMPA is used. What gives ?
 
@@ -33,10 +40,18 @@ Try deactivating the plugin before trying to update. If the upgrade works when t
 If the update still doesn't work, please [[report this as a bug|Guidelines-for-reporting-bugs]].
 
 
+#### I've bundled a new version of a plugin with my theme. Why does TGMPA not show there is an update available ?
+
+Updating with bundled plugins can only be done by setting a minimum required version of the plugin in the settings file - the version array key. Set this to the version number of the updated bundled plugin and things should be fine.
+
+TGMPA cannot obtain information about the version number of bundled plugins itself, so it relies on the information you provide in the settings file to determine if there is an update.
+
+
 #### I get a fatal PHP error `Fatal error: Call to protected TGM_Plugin_Activation::__construct() from invalid context`. Help!
 
-Another theme/plugin also includes TGMPA and is using a really old version of TGMPA (2.3.6 or less - over two years old) which causes that error message. Please contact the theme/plugin author and urge them to upgrade the TGMPA version they include.
+There are at least two copies of TGMPA active in your WP install and one of those is using a really old version of TGMPA (2.3.6 or less - over two years old) which conflicts with the current way of doing things which causes that error message. Please contact the theme/plugin author of the theme/plugin using the old version of TGMPA and urge them to upgrade the TGMPA version they include.
 
 
-#### How do I remove TGMPA from my theme/plugin ?
-Follow [[the removal instructions|Removing-TGM-Plugin-Activation-From-Your-Theme-Or-Plugin]]
+#### I get a fatal PHP error `Fatal error: Class ‘TGM_Bulk_Installer’ not found`. Help!
+
+This error has been fixed in TGMPA v2.4.2. Please upgrade your version of TGMPA or contact the theme/plugin owner using an old version of TGMPA and urge them to upgrade the version they include.

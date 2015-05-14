@@ -1,4 +1,4 @@
-If your theme or plugin no longer needs TGM Plugin Activation (TGMPA) support, then there are the steps you need to take to remove TGMPA. Some initiative may be needed depending on how the theme or plugin author has added it in, and it is assumed you are comfortable editing PHP files / FTP as needed.
+If your theme or plugin no longer needs TGM Plugin Activation (TGMPA) support, then these are the steps you need to take to remove TGMPA. Some initiative may be needed depending on how the theme or plugin author has added it in, and it is assumed you are comfortable editing PHP files / FTP as needed.
 
 1. Find and delete the plugin registration function. It will look something like:
 

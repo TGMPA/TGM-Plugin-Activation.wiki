@@ -3,6 +3,7 @@
 * How can I find out what version of TGMPA is being used ?
 * A plugin says it needs an update, but when I try to update, it says "_The plugin is at the latest version_".
 * I get a fatal PHP error `Fatal error: Call to protected TGM_Plugin_Activation::__construct() from invalid context`. Help!
+* How do I remove TGMPA from my theme/plugin ?
 
 
 #### My theme/plugin includes TGMPA version #, but it seems an older version of TGMPA is used. What gives ?
@@ -35,3 +36,7 @@ If the update still doesn't work, please [report this as a bug]().
 #### I get a fatal PHP error `Fatal error: Call to protected TGM_Plugin_Activation::__construct() from invalid context`. Help!
 
 Another theme/plugin also includes TGMPA and is using a really old version of TGMPA (2.3.6 or less - over two years old) which causes that error message. Please contact the theme/plugin author and urge them to upgrade the TGMPA version they include.
+
+
+#### How do I remove TGMPA from my theme/plugin ?
+Follow [[the removal instructions|Removing-TGM-Plugin-Activation-From-Your-Theme-Or-Plugin]]

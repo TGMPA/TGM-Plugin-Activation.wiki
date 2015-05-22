@@ -14,7 +14,7 @@ If your theme or plugin no longer needs TGM Plugin Activation (TGMPA) support, t
          */
         $plugins = array(
 
-            // Wordpress SEO
+            // WordPress SEO
             array(
                 'name'      => 'WordPress SEO by Yoast',
                 'slug'      => 'wordpress-seo',

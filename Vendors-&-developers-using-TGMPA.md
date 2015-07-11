@@ -13,6 +13,10 @@ http://www.afzaalace.com | Theme: Responsive | [GH/#1](https://github.com/afzaal
 [UsabilityDynamics](http://usabilitydynamics.com/) | Dev-lib: lib-wp-bootstrap | [GH/#1](https://github.com/UsabilityDynamics/lib-wp-bootstrap/issues/1)
 [Perch Design Studio](http://perchmade.com) | Theme: Sisi | [GH/#1](https://github.com/perchmade/SiSi/issues/1)
 https://github.com/repo-storage/core-wp | Dev-lib: core-wp | [GH/#1](https://github.com/repo-storage/core-wp/issues/1)
+[Harvest Web Ministry](https://github.com/harvestweb/wordpress-harvest/) | Theme: Harvest Web Theme | [GH/#2](https://github.com/harvestweb/wordpress-harvest/issues/2)
+https://github.com/juanv87/kissimmee/ | Theme: Kissimmee | [GH/#1](https://github.com/juanv87/kissimmee/issues/1)
+[Artexor](http://artexor.com/) | Theme: Segment and more | [GH/#1](https://github.com/Artexor/Segment/issues/1)
+
 http://para.llel.us/ | Theme: Moxie and more | website contact form
 http://mnkystudio.com/ | Theme: Dotted and more | [Tw: @makedesign](https://twitter.com/makedesign)
 http://www.kriesi.at/ | Theme: Angular, Choices, Propulsion, etc etc | contacted via contact form
@@ -23,5 +27,11 @@ http://www.premiumthemes.com/ | Theme: SimpleText and more | website contact for
 http://designdisease.com/ | Theme: SimpleText and more | website contact form
 http://athemes.com/ | Theme: Moesia and more | website contact form
 http://presscastle.com/ | Theme: Comfy and probably more | e-mail
-
-
+http://burak-aydin.com/ | Theme: Business One and probably more | website contact form
+http://us-themes.com/ | Theme: Impreza and probably more | -- did not find a way
+https://yithemes.com/ | Theme: Maya and probably more | website contact form
+https://theme-dutch.com/ | Theme: Joop and probably more | website contact form
+http://solopine.com/ | Theme: Hickory and probably more | website contact form
+http://cyberchimps.com/ | Theme: Responsive and probably more | website contact form
+http://www.qodethemes.com/ | Theme: Satelite7 and probably more | e-mail
+http://krownthemes.com/ http://rubenbristian.com/ | Theme: Huge and probably more | e-mail

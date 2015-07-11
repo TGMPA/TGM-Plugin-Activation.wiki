@@ -16,7 +16,6 @@ https://github.com/repo-storage/core-wp | Dev-lib: core-wp | [GH/#1](https://git
 [Harvest Web Ministry](https://github.com/harvestweb/wordpress-harvest/) | Theme: Harvest Web Theme | [GH/#2](https://github.com/harvestweb/wordpress-harvest/issues/2)
 https://github.com/juanv87/kissimmee/ | Theme: Kissimmee | [GH/#1](https://github.com/juanv87/kissimmee/issues/1)
 [Artexor](http://artexor.com/) | Theme: Segment and more | [GH/#1](https://github.com/Artexor/Segment/issues/1)
-
 http://para.llel.us/ | Theme: Moxie and more | website contact form
 http://mnkystudio.com/ | Theme: Dotted and more | [Tw: @makedesign](https://twitter.com/makedesign)
 http://www.kriesi.at/ | Theme: Angular, Choices, Propulsion, etc etc | contacted via contact form

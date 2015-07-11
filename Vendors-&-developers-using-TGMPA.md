@@ -30,7 +30,7 @@ http://burak-aydin.com/ | Theme: Business One and probably more | website contac
 http://us-themes.com/ | Theme: Impreza and probably more | -- did not find a way
 https://yithemes.com/ | Theme: Maya and probably more | website contact form
 https://theme-dutch.com/ | Theme: Joop and probably more | website contact form
-http://solopine.com/ | Theme: Hickory and probably more | website contact form
+http://solopine.com/ | Theme: Hickory, Willow and probably more | website contact form
 http://cyberchimps.com/ | Theme: Responsive and probably more | website contact form
 http://www.qodethemes.com/ | Theme: Satelite7 and probably more | e-mail
 http://krownthemes.com/ http://rubenbristian.com/ | Theme: Huge and probably more | e-mail

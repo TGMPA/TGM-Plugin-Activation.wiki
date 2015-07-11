@@ -34,3 +34,8 @@ http://solopine.com/ | Theme: Hickory, Willow and probably more | website contac
 http://cyberchimps.com/ | Theme: Responsive and probably more | website contact form
 http://www.qodethemes.com/ | Theme: Satelite7 and probably more | e-mail
 http://krownthemes.com/ http://rubenbristian.com/ | Theme: Huge and probably more | e-mail
+http://graphicriver.net/user/InvisioThemes | Theme: Cake and probably more | -- did not find a way
+LiveMesh http://portfoliotheme.org/ | Theme: Agile and probably more | [Tw: @live_mesh](https://twitter.com/live_mesh)
+http://wpdevshed.com/ (formally http://wpthemes.co.nz/) | Theme: Restaurateur and probably more | [TW: @wpdevshed](https://twitter.com/wpdevshed)
+https://pixelgrade.com/ | Theme: Adler and probably more | [Tw: @pixelgrade](https://twitter.com/pixelgrade)
+https://www.simplethemes.com/ | Theme: Smpl Skeleton and probably more | website contact form

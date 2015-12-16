@@ -2,41 +2,91 @@ This is a very incomplete list of vendors and developers which we know use TGMPA
 
 Please feel free to add yourself if you use TGMPA in your themes/plugins.
 
-Vendor | Theme/Plugin | Contacted about 2.5
+### Dev Libs
+
+Vendor | Product Name | Contacted about 2.5
 ------ | ------------ | -------------------
-[Inbound Now](https://github.com/inboundnow/landing-pages) | Plugin: Landing Pages | [GH/#176](https://github.com/inboundnow/landing-pages/issues/176)
-[Little Lauber Designs](https://littlelauberdesigns.com/) | Theme: Bourbon Genesis | [GH/#1](https://github.com/JohnLauber/bourbon-genesis/issues/1)
-http://editorialtemplate.com/ | Theme: Editorial Template | [GH/#2](https://github.com/Editorial/Editorial-Template/issues/2)
-https://github.com/repo-storage/BJ-Signature | Theme: BJ Signature | [GH/#1](https://github.com/repo-storage/BJ-Signature/issues/1)
-http://joshualyn.ch/ | Theme: Project Plan | [GH/#1](https://github.com/joshualynch/Project-Plan-WordPress-Theme/issues/1)
-http://www.afzaalace.com | Theme: Responsive | [GH/#1](https://github.com/afzaalace/responsive-wordpress-theme/issues/1)
-[UsabilityDynamics](http://usabilitydynamics.com/) | Dev-lib: lib-wp-bootstrap | [GH/#1](https://github.com/UsabilityDynamics/lib-wp-bootstrap/issues/1)
-[Perch Design Studio](http://perchmade.com) | Theme: Sisi | [GH/#1](https://github.com/perchmade/SiSi/issues/1)
-https://github.com/repo-storage/core-wp | Dev-lib: core-wp | [GH/#1](https://github.com/repo-storage/core-wp/issues/1)
-[Harvest Web Ministry](https://github.com/harvestweb/wordpress-harvest/) | Theme: Harvest Web Theme | [GH/#2](https://github.com/harvestweb/wordpress-harvest/issues/2)
-https://github.com/juanv87/kissimmee/ | Theme: Kissimmee | [GH/#1](https://github.com/juanv87/kissimmee/issues/1)
-[Artexor](http://artexor.com/) | Theme: Segment and more | [GH/#1](https://github.com/Artexor/Segment/issues/1)
-http://para.llel.us/ | Theme: Moxie and more | website contact form
-http://mnkystudio.com/ | Theme: Dotted and more | [Tw: @makedesign](https://twitter.com/makedesign)
-http://www.kriesi.at/ | Theme: Angular, Choices, Propulsion, etc etc | contacted via contact form
-http://mdnw.net/ | Theme: Super-skeleton and several others | [TW: @MNKYstudio](https://twitter.com/MNKYstudio)
-http://shawnsandy.com/ | Theme: Signature, Base Jump | website contact form
-http://www.socialcoup.com/ | Theme: Event Manager | e-mail
-http://www.premiumthemes.com/ | Theme: SimpleText and more | website contact form
-http://designdisease.com/ | Theme: SimpleText and more | website contact form
-http://athemes.com/ | Theme: Moesia and more | website contact form
-http://presscastle.com/ | Theme: Comfy and probably more | e-mail
-http://burak-aydin.com/ | Theme: Business One and probably more | website contact form
-http://us-themes.com/ | Theme: Impreza and probably more | -- did not find a way
-https://yithemes.com/ | Theme: Maya and probably more | website contact form
-https://theme-dutch.com/ | Theme: Joop and probably more | website contact form
-http://solopine.com/ | Theme: Hickory, Willow and probably more | website contact form
-http://cyberchimps.com/ | Theme: Responsive and probably more | website contact form
-http://www.qodethemes.com/ | Theme: Satelite7 and probably more | e-mail
-http://krownthemes.com/ http://rubenbristian.com/ | Theme: Huge and probably more | e-mail
-http://graphicriver.net/user/InvisioThemes | Theme: Cake and probably more | -- did not find a way
-LiveMesh http://portfoliotheme.org/ | Theme: Agile and probably more | [Tw: @live_mesh](https://twitter.com/live_mesh)
-http://wpdevshed.com/ (formally http://wpthemes.co.nz/) | Theme: Restaurateur and probably more | [TW: @wpdevshed](https://twitter.com/wpdevshed)
-https://pixelgrade.com/ | Theme: Adler and probably more | [Tw: @pixelgrade](https://twitter.com/pixelgrade)
-https://www.simplethemes.com/ | Theme: Smpl Skeleton and probably more | website contact form
-[https://www.proteusthemes.com/](ProteusThemes) | Theme: HairPress, CarPress, Webmarket, Readable, Organique, Restaurant, BuildPress, MentalPress, CargoPress and others | website contact form
+https://github.com/repo-storage/core-wp | core-wp | [GH/#1](https://github.com/repo-storage/core-wp/issues/1)
+[UsabilityDynamics](http://usabilitydynamics.com/) | lib-wp-bootstrap | [GH/#1](https://github.com/UsabilityDynamics/lib-wp-bootstrap/issues/1)
+
+### Plugins
+
+Vendor | Product Name | Contacted about 2.5
+------ | ------------ | -------------------
+[TylerDigital](http://tylerdigital.com/) | [ACF TablePress](https://wordpress.org/plugins/acf-tablepress/) | N/A (is/was up-to-date) [GH](https://github.com/tylerdigital/acf-tablepress)
+[MOEWE](http://www.moewe.io/) | [All-in-One Custom Backgrounds Lite](https://wordpress.org/plugins/all-in-one-custom-backgrounds-lite/), [Before After Image Slider Lite](https://wordpress.org/plugins/before-after-image-slider-lite/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-4), [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-12)
+[Daniele De Rosa](http://www.danielederosa.de/) | [Better Facebook Page Box](https://wordpress.org/plugins/better-facebook-page-box/) | [WP forum](https://wordpress.org/support/topic/fatal-error-message-whilst-install-attempted)
+[GromBeestje](http://www.blaatschaap.be/) | [BlaatLogin: OAuth](https://wordpress.org/plugins/blaatschaap-oauth/) | [Blog comment](http://code.blaatschaap.be/2015/05/blaatlogin-oauth-version-0-4-4-released/#comment-1098)
+Jay Chuck Mailen | [Car Demon](https://wordpress.org/plugins/car-demon/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-8)
+[Paul Eiche](http://eichefam.net/) | [Chat for Aesop Story Engine](https://wordpress.org/plugins/chat-for-aesop-story-engine/screenshots/) | [GH/#5](https://github.com/peiche/chat-for-aesop-story-engine/issues/5)
+[Raiserweb](http://www.raiserweb.com/) | [Competition Form](https://wordpress.org/plugins/competition-form/), [Referify WooCommerce Reward Sharing](https://wordpress.org/plugins/referify-woocommerce-reward-sharing/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version)
+[Tiny Giant Studios](http://tinygiantstudios.co.za/) | [Contact Form 7 Designer](https://wordpress.org/plugins/contact-form-7-designer/) | [GH/#2](https://github.com/TinyGiantStudios/cf7-styles/issues/2)
+[ContactUs](http://www.contactus.com/) | [Contact Form 7 Integrations](https://wordpress.org/plugins/contact-form-7-integrations/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-1?replies=1#post-7788362)
+[DeMomentSomTres](http://www.demomentsomtres.com/english/) | [DeMomentSomTres Woocommerce Minimum Purchase](https://wordpress.org/plugins/demomentsomtres-woocommerce-minimum-purchase-message/), [DeMomentSomTres Franquicia](https://wordpress.org/plugins/demomentsomtres-franchise/) and several more | e-mail
+[Hans-Helge Buerger](http://hanshelgebuerger.de/) | [Dicentis Podcast](https://wordpress.org/plugins/dicentis-podcast/) | Appears to no longer us it [GH/#29](https://github.com/Dicentis/dicentis/issues/29)
+[Jan Cejka](http://jancejka.cz/) | [Fakturace](https://wordpress.org/plugins/fakturace/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-10)
+[Hamza Najih](http://www.najih.net/) | [Fullscreen Menu](https://wordpress.org/plugins/fullscreen-menu/) | [GH/#1](https://github.com/ThemePanda/Wordpress-Fullscreen-Menu-Plugin/issues/1)
+[Justin Sternberg](http://jtsternberg.com/) | [Google Analytics Top Content Widget](https://wordpress.org/plugins/google-analytics-top-posts-widget/) | N/A (is/was up-to-date)
+[Hiilite](https://hiilite.com/) | [Hiilite Creative Group Branding](https://wordpress.org/plugins/hiilite-creative-group-branding/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-14)
+[RSW Studio](http://www.realizzazionesitiweb20.it/) | [Immobiliare](https://wordpress.org/plugins/immobiliare/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-9)
+[Inbound Now](https://github.com/inboundnow/landing-pages) | [Landing Pages](https://wordpress.org/plugins/landing-pages/) | [GH/#176](https://github.com/inboundnow/landing-pages/issues/176)
+[MijnPress](http://www.mijnpress.nl/) | [MijnPress onderhoud](https://wordpress.org/plugins/mijnpress-onderhoud/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-15)
+[Myriad Solutionz](http://myriadsolutionz.com/) | [Property Lot Management System](https://wordpress.org/plugins/plms/) | e-mail
+[Pragmatic Mates](http://pragmaticmates.com/) | [Realia](https://wordpress.org/plugins/realia/) | N/A (is/was up-to-date) [GH](https://github.com/PragmaticMates/realia)
+[bgermann](https://profiles.wordpress.org/bgermann/) | [Really Simple CAPTCHA for cformsII](https://wordpress.org/plugins/cforms2-really-simple-captcha/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-2)
+[Jan Köster](http://www.cbjck.de/) | [RecipePress reloaded](https://wordpress.org/plugins/recipepress-reloaded/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-3)
+[Key Capability Ltd](https://justinandco.com/) | [Role Includer](https://wordpress.org/plugins/role-includer/), [User Upgrade Capability](https://wordpress.org/plugins/user-upgrade-capability/), [Role Based Help Notes](https://wordpress.org/plugins/role-based-help-notes/) and possibly more | N/A (is/was up-to-date)
+[tobyhage](https://profiles.wordpress.org/tobyhage/) | [SEO Monitor](https://wordpress.org/plugins/seo-monitor/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-13)
+[Michael Lautman](https://profiles.wordpress.org/michaellautman/) | [Simple Directory](https://wordpress.org/plugins/simple-directory/) | [GH/#1](https://github.com/michaellautman/simple-directory/issues/1)
+[Robin Works](http://robin.works/) | [Simple Listings for Genesis](https://wordpress.org/plugins/simple-listings-genesis/) | N/A (is/was up-to-date) [GH](https://github.com/robincornett/simple-listings-genesis)
+[Senlin Online](http://so-wp.com/) | [SO Simple Gallery](https://wordpress.org/plugins/so-simple-gallery/), [SO Related Posts](https://wordpress.org/plugins/so-related-posts/) and several others | [GH/#2](https://github.com/senlin/so-simple-gallery/issues/2), [GH/#4](https://github.com/senlin/so-related-posts/issues/4)
+[ThemeBoy](http://themeboy.com/) | [Sportspress](https://wordpress.org/plugins/sportspress/) | N/A (is/was up-to-date) [GH](https://github.com/ThemeBoy/SportsPress)
+[SwiftyLife](http://swiftylife.com/) | [Swifty Page Manager](https://wordpress.org/plugins/swifty-page-manager/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-16)
+[rockschtar](https://profiles.wordpress.org/rockschtar/) | [TinyMCE Comment Field - WYSIWYG](https://wordpress.org/plugins/tinymce-comment-field/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-11)
+[seven three two](http://weare732.com/) | [Ultimo WP](https://wordpress.org/plugins/ultimo-wp/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-7)
+[userpress](https://profiles.wordpress.org/userpress/) | [UserAlerts](https://wordpress.org/plugins/useralerts/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-6)[WP Weaver](http://weavertheme.com/) | [Weaver Show Sliders](https://wordpress.org/plugins/show-sliders/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-5)
+[Max Foundry](http://www.maxfoundry.com/) | [WordPress Gallery Plugin/Maxgalleria](https://wordpress.org/plugins/maxgalleria/) | N/A (is/was up-to-date)
+[grfx](https://profiles.wordpress.org/grfx) | [WordPress Stock Images](https://wordpress.org/plugins/grfx/) | [GH/#1](https://github.com/orangeman555/grfx/issues/1)
+[Stuart Starr](http://stueynet.com/) / [WPCore](https://wpcore.com/) | [WPCore Plugin Manager](https://wordpress.org/plugins/wpcore/) | [GH/#6](https://github.com/stueynet/wpcore/issues/6)
+[Level Four Development](http://www.levelfourdevelopment.com/) | [WP EasyCart](https://wordpress.org/plugins/wp-easycart/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-17)
+[Rocket Plugins](http://rocketplugins.com/) | [WP Mobile Plugin](https://wordpress.org/plugins/rocket-wp-mobile/) | website contact form
+[Usability Dynamics](https://www.usabilitydynamics.com/) | [WP-Property](https://wordpress.org/plugins/wp-property/) | [GH/#207](https://github.com/wp-property/wp-property/issues/207)
+
+
+### Themes
+
+Vendor | Product Name | Contacted about 2.5
+------ | ------------ | -------------------
+[Little Lauber Designs](https://littlelauberdesigns.com/) | Bourbon Genesis | [GH/#1](https://github.com/JohnLauber/bourbon-genesis/issues/1)
+http://editorialtemplate.com/ | Editorial Template | [GH/#2](https://github.com/Editorial/Editorial-Template/issues/2)
+https://github.com/repo-storage/BJ-Signature | BJ Signature | [GH/#1](https://github.com/repo-storage/BJ-Signature/issues/1)
+http://joshualyn.ch/ | Project Plan | [GH/#1](https://github.com/joshualynch/Project-Plan-WordPress-Theme/issues/1)
+http://www.afzaalace.com | Responsive | [GH/#1](https://github.com/afzaalace/responsive-wordpress-theme/issues/1)
+[Perch Design Studio](http://perchmade.com) | Sisi | [GH/#1](https://github.com/perchmade/SiSi/issues/1)
+[Harvest Web Ministry](https://github.com/harvestweb/wordpress-harvest/) | Harvest Web Theme | [GH/#2](https://github.com/harvestweb/wordpress-harvest/issues/2)
+https://github.com/juanv87/kissimmee/ | Kissimmee | [GH/#1](https://github.com/juanv87/kissimmee/issues/1)
+[Artexor](http://artexor.com/) | Segment and more | [GH/#1](https://github.com/Artexor/Segment/issues/1)
+http://para.llel.us/ | Moxie and more | website contact form
+http://mnkystudio.com/ | Dotted and more | [Tw: @makedesign](https://twitter.com/makedesign)
+http://www.kriesi.at/ | Angular, Choices, Propulsion, etc etc | contacted via contact form
+http://mdnw.net/ | Super-skeleton and several others | [TW: @MNKYstudio](https://twitter.com/MNKYstudio)
+http://shawnsandy.com/ | Signature, Base Jump | website contact form
+http://www.socialcoup.com/ | Event Manager | e-mail
+http://www.premiumthemes.com/ | SimpleText and more | website contact form
+http://designdisease.com/ | SimpleText and more | website contact form
+http://athemes.com/ | Moesia and more | website contact form
+http://presscastle.com/ | Comfy and probably more | e-mail
+http://burak-aydin.com/ | Business One and probably more | website contact form
+http://us-themes.com/ | Impreza and probably more | -- did not find a way
+https://yithemes.com/ | Maya and probably more | website contact form
+https://theme-dutch.com/ | Joop and probably more | website contact form
+http://solopine.com/ | Hickory, Willow and probably more | website contact form
+http://cyberchimps.com/ | Responsive and probably more | website contact form
+http://www.qodethemes.com/ | Satelite7 and probably more | e-mail
+http://krownthemes.com/ http://rubenbristian.com/ | Huge and probably more | e-mail
+http://graphicriver.net/user/InvisioThemes | Cake and probably more | -- did not find a way
+LiveMesh http://portfoliotheme.org/ | Agile and probably more | [Tw: @live_mesh](https://twitter.com/live_mesh)
+http://wpdevshed.com/ (formally http://wpthemes.co.nz/) | Restaurateur and probably more | [TW: @wpdevshed](https://twitter.com/wpdevshed)
+https://pixelgrade.com/ | Adler and probably more | [Tw: @pixelgrade](https://twitter.com/pixelgrade)
+https://www.simplethemes.com/ | Smpl Skeleton and probably more | website contact form
+[https://www.proteusthemes.com/](ProteusThemes) | HairPress, CarPress, Webmarket, Readable, Organique, Restaurant, BuildPress, MentalPress, CargoPress and others | website contact form

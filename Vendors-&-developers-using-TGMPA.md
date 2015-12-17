@@ -29,8 +29,10 @@ Jay Chuck Mailen | [Car Demon](https://wordpress.org/plugins/car-demon/) | [WP f
 [Justin Sternberg](http://jtsternberg.com/) | [Google Analytics Top Content Widget](https://wordpress.org/plugins/google-analytics-top-posts-widget/) | N/A (is/was up-to-date)
 [Hiilite](https://hiilite.com/) | [Hiilite Creative Group Branding](https://wordpress.org/plugins/hiilite-creative-group-branding/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-14)
 [RSW Studio](http://www.realizzazionesitiweb20.it/) | [Immobiliare](https://wordpress.org/plugins/immobiliare/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-9)
+[Matthias Pfefferle](http://pfefferle.org/) | [IndieWeb](https://wordpress.org/plugins/indieweb/) | N/A (is/was up-to-date)
 [Inbound Now](https://github.com/inboundnow/landing-pages) | [Landing Pages](https://wordpress.org/plugins/landing-pages/) | [GH/#176](https://github.com/inboundnow/landing-pages/issues/176)
 [MijnPress](http://www.mijnpress.nl/) | [MijnPress onderhoud](https://wordpress.org/plugins/mijnpress-onderhoud/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-15)
+[W3guy](http://w3guy.com/) | [ProfilePress](https://wordpress.org/plugins/ppress/) | N/A (is/was up-to-date) 
 [Myriad Solutionz](http://myriadsolutionz.com/) | [Property Lot Management System](https://wordpress.org/plugins/plms/) | e-mail
 [Pragmatic Mates](http://pragmaticmates.com/) | [Realia](https://wordpress.org/plugins/realia/) | N/A (is/was up-to-date) [GH](https://github.com/PragmaticMates/realia)
 [bgermann](https://profiles.wordpress.org/bgermann/) | [Really Simple CAPTCHA for cformsII](https://wordpress.org/plugins/cforms2-really-simple-captcha/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-2)
@@ -41,6 +43,7 @@ Jay Chuck Mailen | [Car Demon](https://wordpress.org/plugins/car-demon/) | [WP f
 [Robin Works](http://robin.works/) | [Simple Listings for Genesis](https://wordpress.org/plugins/simple-listings-genesis/) | N/A (is/was up-to-date) [GH](https://github.com/robincornett/simple-listings-genesis)
 [Senlin Online](http://so-wp.com/) | [SO Simple Gallery](https://wordpress.org/plugins/so-simple-gallery/), [SO Related Posts](https://wordpress.org/plugins/so-related-posts/) and several others | [GH/#2](https://github.com/senlin/so-simple-gallery/issues/2), [GH/#4](https://github.com/senlin/so-related-posts/issues/4)
 [ThemeBoy](http://themeboy.com/) | [Sportspress](https://wordpress.org/plugins/sportspress/) | N/A (is/was up-to-date) [GH](https://github.com/ThemeBoy/SportsPress)
+[AshWebStudio](https://www.sunshinephotocart.com/) | [Sunshine Photo Cart](https://wordpress.org/plugins/sunshine-photo-cart/) | N/A (is/was up-to-date)
 [SwiftyLife](http://swiftylife.com/) | [Swifty Page Manager](https://wordpress.org/plugins/swifty-page-manager/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-16)
 [rockschtar](https://profiles.wordpress.org/rockschtar/) | [TinyMCE Comment Field - WYSIWYG](https://wordpress.org/plugins/tinymce-comment-field/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-11)
 [seven three two](http://weare732.com/) | [Ultimo WP](https://wordpress.org/plugins/ultimo-wp/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-7)

@@ -13,7 +13,7 @@ https://github.com/repo-storage/core-wp | core-wp | [GH/#1](https://github.com/r
 
 Vendor | Product Name | Contacted about 2.5
 ------ | ------------ | -------------------
-[TylerDigital](http://tylerdigital.com/) | [ACF TablePress](https://wordpress.org/plugins/acf-tablepress/) | N/A (is/was up-to-date) [GH](https://github.com/tylerdigital/acf-tablepress)
+[TylerDigital](http://tylerdigital.com/) | [ACF TablePress](https://wordpress.org/plugins/acf-tablepress/) | [WP forum](https://wordpress.org/support/topic/unable-to-login-to-my-wordpress-site-1) [GH](https://github.com/tylerdigital/acf-tablepress)
 [MOEWE](http://www.moewe.io/) | [All-in-One Custom Backgrounds Lite](https://wordpress.org/plugins/all-in-one-custom-backgrounds-lite/), [Before After Image Slider Lite](https://wordpress.org/plugins/before-after-image-slider-lite/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-4), [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-12)
 [Daniele De Rosa](http://www.danielederosa.de/) | [Better Facebook Page Box](https://wordpress.org/plugins/better-facebook-page-box/) | [WP forum](https://wordpress.org/support/topic/fatal-error-message-whilst-install-attempted)
 [GromBeestje](http://www.blaatschaap.be/) | [BlaatLogin: OAuth](https://wordpress.org/plugins/blaatschaap-oauth/) | [Blog comment](http://code.blaatschaap.be/2015/05/blaatlogin-oauth-version-0-4-4-released/#comment-1098)
@@ -63,39 +63,49 @@ VortexThemes | [Rating System](https://wordpress.org/plugins/rating-system/) | N
 
 Vendor | Product Name | Contacted about 2.5
 ------ | ------------ | -------------------
+[accessPress](https://accesspressthemes.com/) | [AccessPress Basic](https://wordpress.org/themes/accesspress-basic/), [AccessPress Mag](https://wordpress.org/themes/accesspress-mag/), [AccessPress Root](https://wordpress.org/themes/accesspress-root/), [AccessPress Store](https://wordpress.org/themes/accesspress-store/) and probably more | N/A (is/was up-to-date)
 https://pixelgrade.com/ | Adler and probably more | [Tw: @pixelgrade](https://twitter.com/pixelgrade)
 [LiveMesh](http://portfoliotheme.org/) | Agile and probably more | [Tw: @live_mesh](https://twitter.com/live_mesh)
 http://www.kriesi.at/ | Angular, Choices, Propulsion, etc etc | contacted via contact form
 [Little Lauber Designs](https://littlelauberdesigns.com/) | Bourbon Genesis | [GH/#1](https://github.com/JohnLauber/bourbon-genesis/issues/1)
+[CK Themes](http://www.ckthemes.com/) | [Birva](https://wordpress.org/themes/birva/) | [Trac](https://themes.trac.wordpress.org/ticket/26110)
 https://github.com/repo-storage/BJ-Signature | BJ Signature | [GH/#1](https://github.com/repo-storage/BJ-Signature/issues/1)
-http://burak-aydin.com/ | Business One and probably more | website contact form
+[Webriti Themes](http://webriti.com/) | [Bluestreet](https://wordpress.org/themes/bluestreet/) | [Trac](https://themes.trac.wordpress.org/ticket/27287)
+[Burak Aydin](http://burak-aydin.com/) | [Business One](https://wordpress.org/themes/business-one/), [Mixed](https://wordpress.org/themes/mixed/) and probably more | website contact form
 http://graphicriver.net/user/InvisioThemes | Cake and probably more | -- did not find a way
 http://presscastle.com/ | Comfy and probably more | e-mail
+[Kopa Theme](http://kopatheme.com/) | [Divine Lite]() | [Trac](https://themes.trac.wordpress.org/ticket/28595)
 http://mnkystudio.com/ | Dotted and more | [Tw: @makedesign](https://twitter.com/makedesign)
 http://editorialtemplate.com/ | Editorial Template | [GH/#2](https://github.com/Editorial/Editorial-Template/issues/2)
+[AweThemes](http://www.awethemes.com/) | [Envy](https://wordpress.org/themes/envy/) | [Trac](https://themes.trac.wordpress.org/ticket/26554)
 http://www.socialcoup.com/ | Event Manager | e-mail
+[Axebelk Technologies](http://www.axebelk.com/) | [GlassyShop](https://wordpress.org/themes/glassyshop/) | [Trac](https://themes.trac.wordpress.org/ticket/25814)
 [https://www.proteusthemes.com/](ProteusThemes) | HairPress, CarPress, Webmarket, Readable, Organique, Restaurant, BuildPress, MentalPress, CargoPress and others | website contact form
 [Harvest Web Ministry](https://github.com/harvestweb/wordpress-harvest/) | Harvest Web Theme | [GH/#2](https://github.com/harvestweb/wordpress-harvest/issues/2)
 http://solopine.com/ | Hickory, Willow and probably more | website contact form
 http://krownthemes.com/ http://rubenbristian.com/ | Huge and probably more | e-mail
+[TemplatesNext](http://www.templatesnext.org/) | [i-Craft](https://wordpress.org/themes/i-craft/), [i-Excel](http://www.templatesnext.org/) | website contact form
 http://us-themes.com/ | Impreza and probably more | -- did not find a way
 https://theme-dutch.com/ | Joop and probably more | website contact form
+[7th Queen](http://seventhqueen.com/) | Kleo | -- unsure of version in sure
 https://github.com/juanv87/kissimmee/ | Kissimmee | [GH/#1](https://github.com/juanv87/kissimmee/issues/1)
 https://yithemes.com/ | Maya and probably more | website contact form
-http://athemes.com/ | Moesia and more | website contact form
+[AThemes](http://athemes.com/) | [Moesia](https://wordpress.org/themes/moesia/), [Perth](https://wordpress.org/themes/perth/), [Quill](https://wordpress.org/themes/quill/), [Rocked](https://wordpress.org/themes/rocked/), [Sydney](https://wordpress.org/themes/sydney/) and more | website contact form and [WP forum](https://wordpress.org/support/topic/fatal-error-from-quill-plugin)
 http://para.llel.us/ | Moxie and more | website contact form
-[ThemeHall](https://themehall.com/) | [Omega](https://wordpress.org/themes/omega/) | N/A (is/was up-to-date)
+[ThemeHall](https://themehall.com/) | [Omega](https://wordpress.org/themes/omega/) | [WP forum](https://wordpress.org/support/topic/error-activating-5)
+[August Infotech](http://www.augustinfotech.com/) | [Portfilo](https://wordpress.org/themes/portfilo/) | N/A (is/was up-to-date)
 http://joshualyn.ch/ | Project Plan | [GH/#1](https://github.com/joshualynch/Project-Plan-WordPress-Theme/issues/1)
 http://www.afzaalace.com | Responsive | [GH/#1](https://github.com/afzaalace/responsive-wordpress-theme/issues/1)
 http://cyberchimps.com/ | Responsive and probably more | website contact form
-http://wpdevshed.com/ (formally http://wpthemes.co.nz/) | Restaurateur, WP Jurist and probably more | [TW: @wpdevshed](https://twitter.com/wpdevshed)
+[WP DevShed](http://wpdevshed.com/) (formally http://wpthemes.co.nz/) | Restaurateur, WP Jurist and probably more | [TW: @wpdevshed](https://twitter.com/wpdevshed)
 http://www.qodethemes.com/ | Satelite7 and probably more | e-mail
 [Artexor](http://artexor.com/) | Segment and more | [GH/#1](https://github.com/Artexor/Segment/issues/1)
 http://shawnsandy.com/ | Signature, Base Jump | website contact form
 [Perch Design Studio](http://perchmade.com) | Sisi | [GH/#1](https://github.com/perchmade/SiSi/issues/1)
 http://www.premiumthemes.com/ | SimpleText and more | website contact form
 http://designdisease.com/ | SimpleText and more | website contact form
+[SKSDev](http://www.sksdev.com/) | [SKSDev](https://wordpress.org/themes/sksdev/) | N/A (is/was up-to-date)
 https://www.simplethemes.com/ | Smpl Skeleton and probably more | website contact form
-[AThemes](http://athemes.com/) | [Sydney](https://wordpress.org/themes/sydney/) | N/A (is/was up-to-date)
+Blair Jersyer | [Span](https://wordpress.org/themes/span/) | [Trac](https://themes.trac.wordpress.org/ticket/27606)
 http://mdnw.net/ | Super-skeleton and several others | [TW: @MNKYstudio](https://twitter.com/MNKYstudio)
 [ThemeIsle](http://themeisle.com/) | [Zerif Lite](https://wordpress.org/themes/zerif-lite/) | N/A (is/was up-to-date)

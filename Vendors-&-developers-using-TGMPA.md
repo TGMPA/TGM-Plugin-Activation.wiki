@@ -32,14 +32,17 @@ Jay Chuck Mailen | [Car Demon](https://wordpress.org/plugins/car-demon/) | [WP f
 [Matthias Pfefferle](http://pfefferle.org/) | [IndieWeb](https://wordpress.org/plugins/indieweb/) | N/A (is/was up-to-date)
 [Inbound Now](https://github.com/inboundnow/landing-pages) | [Landing Pages](https://wordpress.org/plugins/landing-pages/) | [GH/#176](https://github.com/inboundnow/landing-pages/issues/176)
 [MijnPress](http://www.mijnpress.nl/) | [MijnPress onderhoud](https://wordpress.org/plugins/mijnpress-onderhoud/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-15)
+[SmartCat](https://smartcatdesign.net/) | [Our Team Enhanced](https://wordpress.org/plugins/our-team-enhanced/) | N/A (is/was up-to-date) 
 [W3guy](http://w3guy.com/) | [ProfilePress](https://wordpress.org/plugins/ppress/) | N/A (is/was up-to-date) 
 [Myriad Solutionz](http://myriadsolutionz.com/) | [Property Lot Management System](https://wordpress.org/plugins/plms/) | e-mail
+VortexThemes | [Rating System](https://wordpress.org/plugins/rating-system/) | N/A (is/was up-to-date) [GH](http://github.com/VortexThemes/rating-system)
 [Pragmatic Mates](http://pragmaticmates.com/) | [Realia](https://wordpress.org/plugins/realia/) | N/A (is/was up-to-date) [GH](https://github.com/PragmaticMates/realia)
 [bgermann](https://profiles.wordpress.org/bgermann/) | [Really Simple CAPTCHA for cformsII](https://wordpress.org/plugins/cforms2-really-simple-captcha/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-2)
 [Jan Köster](http://www.cbjck.de/) | [RecipePress reloaded](https://wordpress.org/plugins/recipepress-reloaded/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-3)
 [Key Capability Ltd](https://justinandco.com/) | [Role Includer](https://wordpress.org/plugins/role-includer/), [User Upgrade Capability](https://wordpress.org/plugins/user-upgrade-capability/), [Role Based Help Notes](https://wordpress.org/plugins/role-based-help-notes/) and possibly more | N/A (is/was up-to-date)
 [tobyhage](https://profiles.wordpress.org/tobyhage/) | [SEO Monitor](https://wordpress.org/plugins/seo-monitor/) | [WP forum](https://wordpress.org/support/topic/please-upgrade-tgmpa-to-latest-version-13)
 [Michael Lautman](https://profiles.wordpress.org/michaellautman/) | [Simple Directory](https://wordpress.org/plugins/simple-directory/) | [GH/#1](https://github.com/michaellautman/simple-directory/issues/1)
+[Andy Forsberg](http://andyforsberg.com/) | [Sexy Author Bio](https://wordpress.org/plugins/sexy-author-bio/) | N/A (is/was up-to-date)
 [Robin Works](http://robin.works/) | [Simple Listings for Genesis](https://wordpress.org/plugins/simple-listings-genesis/) | N/A (is/was up-to-date) [GH](https://github.com/robincornett/simple-listings-genesis)
 [Senlin Online](http://so-wp.com/) | [SO Simple Gallery](https://wordpress.org/plugins/so-simple-gallery/), [SO Related Posts](https://wordpress.org/plugins/so-related-posts/) and several others | [GH/#2](https://github.com/senlin/so-simple-gallery/issues/2), [GH/#4](https://github.com/senlin/so-related-posts/issues/4)
 [ThemeBoy](http://themeboy.com/) | [Sportspress](https://wordpress.org/plugins/sportspress/) | N/A (is/was up-to-date) [GH](https://github.com/ThemeBoy/SportsPress)
@@ -60,36 +63,39 @@ Jay Chuck Mailen | [Car Demon](https://wordpress.org/plugins/car-demon/) | [WP f
 
 Vendor | Product Name | Contacted about 2.5
 ------ | ------------ | -------------------
+https://pixelgrade.com/ | Adler and probably more | [Tw: @pixelgrade](https://twitter.com/pixelgrade)
+[LiveMesh](http://portfoliotheme.org/) | Agile and probably more | [Tw: @live_mesh](https://twitter.com/live_mesh)
+http://www.kriesi.at/ | Angular, Choices, Propulsion, etc etc | contacted via contact form
 [Little Lauber Designs](https://littlelauberdesigns.com/) | Bourbon Genesis | [GH/#1](https://github.com/JohnLauber/bourbon-genesis/issues/1)
-http://editorialtemplate.com/ | Editorial Template | [GH/#2](https://github.com/Editorial/Editorial-Template/issues/2)
 https://github.com/repo-storage/BJ-Signature | BJ Signature | [GH/#1](https://github.com/repo-storage/BJ-Signature/issues/1)
+http://burak-aydin.com/ | Business One and probably more | website contact form
+http://graphicriver.net/user/InvisioThemes | Cake and probably more | -- did not find a way
+http://presscastle.com/ | Comfy and probably more | e-mail
+http://mnkystudio.com/ | Dotted and more | [Tw: @makedesign](https://twitter.com/makedesign)
+http://editorialtemplate.com/ | Editorial Template | [GH/#2](https://github.com/Editorial/Editorial-Template/issues/2)
+http://www.socialcoup.com/ | Event Manager | e-mail
+[https://www.proteusthemes.com/](ProteusThemes) | HairPress, CarPress, Webmarket, Readable, Organique, Restaurant, BuildPress, MentalPress, CargoPress and others | website contact form
+[Harvest Web Ministry](https://github.com/harvestweb/wordpress-harvest/) | Harvest Web Theme | [GH/#2](https://github.com/harvestweb/wordpress-harvest/issues/2)
+http://solopine.com/ | Hickory, Willow and probably more | website contact form
+http://krownthemes.com/ http://rubenbristian.com/ | Huge and probably more | e-mail
+http://us-themes.com/ | Impreza and probably more | -- did not find a way
+https://theme-dutch.com/ | Joop and probably more | website contact form
+https://github.com/juanv87/kissimmee/ | Kissimmee | [GH/#1](https://github.com/juanv87/kissimmee/issues/1)
+https://yithemes.com/ | Maya and probably more | website contact form
+http://athemes.com/ | Moesia and more | website contact form
+http://para.llel.us/ | Moxie and more | website contact form
+[ThemeHall](https://themehall.com/) | [Omega](https://wordpress.org/themes/omega/) | N/A (is/was up-to-date)
 http://joshualyn.ch/ | Project Plan | [GH/#1](https://github.com/joshualynch/Project-Plan-WordPress-Theme/issues/1)
 http://www.afzaalace.com | Responsive | [GH/#1](https://github.com/afzaalace/responsive-wordpress-theme/issues/1)
-[Perch Design Studio](http://perchmade.com) | Sisi | [GH/#1](https://github.com/perchmade/SiSi/issues/1)
-[Harvest Web Ministry](https://github.com/harvestweb/wordpress-harvest/) | Harvest Web Theme | [GH/#2](https://github.com/harvestweb/wordpress-harvest/issues/2)
-https://github.com/juanv87/kissimmee/ | Kissimmee | [GH/#1](https://github.com/juanv87/kissimmee/issues/1)
+http://cyberchimps.com/ | Responsive and probably more | website contact form
+http://wpdevshed.com/ (formally http://wpthemes.co.nz/) | Restaurateur, WP Jurist and probably more | [TW: @wpdevshed](https://twitter.com/wpdevshed)
+http://www.qodethemes.com/ | Satelite7 and probably more | e-mail
 [Artexor](http://artexor.com/) | Segment and more | [GH/#1](https://github.com/Artexor/Segment/issues/1)
-http://para.llel.us/ | Moxie and more | website contact form
-http://mnkystudio.com/ | Dotted and more | [Tw: @makedesign](https://twitter.com/makedesign)
-http://www.kriesi.at/ | Angular, Choices, Propulsion, etc etc | contacted via contact form
-http://mdnw.net/ | Super-skeleton and several others | [TW: @MNKYstudio](https://twitter.com/MNKYstudio)
 http://shawnsandy.com/ | Signature, Base Jump | website contact form
-http://www.socialcoup.com/ | Event Manager | e-mail
+[Perch Design Studio](http://perchmade.com) | Sisi | [GH/#1](https://github.com/perchmade/SiSi/issues/1)
 http://www.premiumthemes.com/ | SimpleText and more | website contact form
 http://designdisease.com/ | SimpleText and more | website contact form
-http://athemes.com/ | Moesia and more | website contact form
-http://presscastle.com/ | Comfy and probably more | e-mail
-http://burak-aydin.com/ | Business One and probably more | website contact form
-http://us-themes.com/ | Impreza and probably more | -- did not find a way
-https://yithemes.com/ | Maya and probably more | website contact form
-https://theme-dutch.com/ | Joop and probably more | website contact form
-http://solopine.com/ | Hickory, Willow and probably more | website contact form
-http://cyberchimps.com/ | Responsive and probably more | website contact form
-http://www.qodethemes.com/ | Satelite7 and probably more | e-mail
-http://krownthemes.com/ http://rubenbristian.com/ | Huge and probably more | e-mail
-http://graphicriver.net/user/InvisioThemes | Cake and probably more | -- did not find a way
-LiveMesh http://portfoliotheme.org/ | Agile and probably more | [Tw: @live_mesh](https://twitter.com/live_mesh)
-http://wpdevshed.com/ (formally http://wpthemes.co.nz/) | Restaurateur and probably more | [TW: @wpdevshed](https://twitter.com/wpdevshed)
-https://pixelgrade.com/ | Adler and probably more | [Tw: @pixelgrade](https://twitter.com/pixelgrade)
 https://www.simplethemes.com/ | Smpl Skeleton and probably more | website contact form
-[https://www.proteusthemes.com/](ProteusThemes) | HairPress, CarPress, Webmarket, Readable, Organique, Restaurant, BuildPress, MentalPress, CargoPress and others | website contact form
+[AThemes](http://athemes.com/) | [Sydney](https://wordpress.org/themes/sydney/) | N/A (is/was up-to-date)
+http://mdnw.net/ | Super-skeleton and several others | [TW: @MNKYstudio](https://twitter.com/MNKYstudio)
+[ThemeIsle](http://themeisle.com/) | [Zerif Lite](https://wordpress.org/themes/zerif-lite/) | N/A (is/was up-to-date)
